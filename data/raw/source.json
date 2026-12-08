@@ -1,0 +1,11 @@
+{
+  "dataset": "AqSolDB",
+  "version": "1.0",
+  "doi": "10.7910/DVN/OVHAW8",
+  "download_url": "https://dataverse.harvard.edu/api/access/datafile/3407241?format=original",
+  "download_method": "urllib with explicit User-Agent",
+  "downloaded_at_utc": "2026-12-08T09:52:45.332640+00:00",
+  "license": "CC0-1.0 (original Harvard Dataverse record)",
+  "sha256": "7c47e021d03a5720f53cfddb7aef90c8911ea276a36306c839798733d8630332",
+  "target": "Solubility = log10(S / (mol/L))"
+}

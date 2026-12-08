@@ -1,0 +1,13 @@
+{
+  "raw_sha256": "7c47e021d03a5720f53cfddb7aef90c8911ea276a36306c839798733d8630332",
+  "rdkit_version": "2026.09.3",
+  "input_rows": 9982,
+  "retained_rows": 9980,
+  "removed_rows": 2,
+  "removal_counts": {
+    "invalid_or_empty_structure": 2
+  },
+  "conflicting_structure_groups": 0,
+  "retained_multifragment_rows": 1098,
+  "policy": "Canonical isomeric SMILES; retain charge, stereochemistry and all fragments; no tautomer normalization; exclude conflicting duplicate groups; keep first identical-label duplicate; no target outlier filtering."
+}

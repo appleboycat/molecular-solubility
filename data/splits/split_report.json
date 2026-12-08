@@ -1,0 +1,25 @@
+{
+  "method": "random split after canonical-isomeric-SMILES deduplication",
+  "seed": 42,
+  "fractions": {
+    "train": 0.8,
+    "valid": 0.1,
+    "test": 0.1
+  },
+  "counts": {
+    "train": 7984,
+    "valid": 998,
+    "test": 998
+  },
+  "source_sha256": "2832f62e9ce573dae3737960e16b83cfdc334c45873ff5e7e5b6f6a900e4e6b8",
+  "split_sha256": {
+    "train": "343364f9482657dcc479c1aef9bb25b9609f7f77031c7178f42d504f8886cb8f",
+    "valid": "a087f1669045927cd72578252d1cfd8c5ead8adc07eecbec8fe155aa05c7447f",
+    "test": "7e2b989a5f988e1d54c3987bcd0f11e4bec8bf06816c15567ce91b0abbf97736"
+  },
+  "python": "3.12.3",
+  "pandas": "3.1.2",
+  "scikit-learn": "1.9.1",
+  "limitations": "Similar molecules/scaffolds may occur across sets; canonical SMILES does not unify all chemically equivalent forms.",
+  "test_policy": "Do not use test labels to choose models, preprocessing or hyperparameters."
+}

@@ -1,0 +1,10 @@
+{
+  "fingerprint": "RDKit Morgan bit fingerprint",
+  "radius": 2,
+  "bits": 2048,
+  "similarity": "Tanimoto",
+  "rdkit": "2026.09.3",
+  "queries": "5 largest absolute validation errors",
+  "search_pool": "training only",
+  "limitations": "Fingerprint similarity is not proof of equal solubility or model uncertainty; nearest structures are not necessarily nearest in the 8 model descriptors."
+}

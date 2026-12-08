@@ -1,0 +1,19 @@
+{
+  "features_in_order": [
+    "MolWt",
+    "MolLogP",
+    "TPSA",
+    "HBD",
+    "HBA",
+    "RotatableBonds",
+    "RingCount",
+    "HeavyAtomCount"
+  ],
+  "rdkit_version": "2026.09.3",
+  "split_report_sha256": "f4a2469b4d502ca11e79e522e865b71e21b67be9b8d65aaf2f0e9c561b0f6fb2",
+  "feature_file_sha256": {
+    "train": "aae05fa2e36c2ae30bc1d9df76dbf3eae2fe1831639845e6d6e419deca5ca6ac",
+    "valid": "f3381ce4fcebaaed62ef6ab89aace30360658dab525da5280fcd962307004ba7"
+  },
+  "policy": "Computed from full canonical structure including all fragments; no labels, fitting, scaling or imputation; test set not processed."
+}
